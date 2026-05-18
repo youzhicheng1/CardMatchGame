@@ -1,0 +1,39 @@
+# Build outputs
+build/
+Build/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+ipch/
+Debug/
+Release/
+*.lastbuildstate
+*.tlog/
+*.recipe
+*.log
+*.obj
+*.pdb
+*.res
+*.exe
+*.dll
+*.ilk
+*.exp
+*.lib
+*.FileListAbsolute.txt
+Browse.VC.db*
+
+# Cocos2d-x generated
+cocos2d/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
